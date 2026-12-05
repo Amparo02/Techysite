@@ -5,12 +5,27 @@
 
 body {
     color: #DEE7F7;
-    background-image: url("./images/backgrounds.gif");
-    background-size: cover;
-
     text-align: center;
     font-family: "Milker", sans-serif;
     font-style: normal;
+    margin: 0;
+}
+
+#hero{
+    height: 100vh;
+    background-image: url("./images/backgrounds.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    text-align: center;
+    background-color: #DEE7F7;
+    width: 100%;
+    margin: 0;
+    color: #005EF5;
 }
 
 .btn_applynow {
@@ -33,4 +48,8 @@ body {
 #techlogo {
     width: 150px;
     height: auto;
+}
+
+h1 {
+    text-shadow: 0px 0px 15px #0066CC;
 }
